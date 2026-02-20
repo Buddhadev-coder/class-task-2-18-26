@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO WEBSITE</title>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+
+    <header class="py-3 z-[9999] fixed top-0 left-0 w-full bg-black">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <a href="#" class="text-[30px] lg:text-[40px] font-bold text-[#FF8C00] leading-[42px]">
+                    DEV.WEB
+                </a>
+
+                <nav class="absolute lg:static left-0 top-full w-full lg:w-auto -translate-x-full lg:translate-x-0 transition-all duration-300 ease-in lg:transition-none"
+                    id="nav-menu">
+                    <ul class="flex flex-col lg:flex-row gap-3 lg:gap-8 p-4 lg:p-0  bg-white lg:bg-transparent">
+                        <li class="group">
+                            <a href="#home"
+                                class="text-black lg:text-[#FF8C00]  text-[16px] lg:text-[18px] font-medium leading-[24px]">
+                                Home
+                            </a>
+                        </li>
+                        <li class="group">
+                            <a href="#home"
+                                class="text-black lg:text-white  text-[16px] lg:text-[18px] font-medium leading-[24px] group-hover:text-[#FF8C00] transition-all duration-300 ease-in">
+                                About
+                            </a>
+                        </li>
+                        <li class="group">
+                            <a href="#home"
+                                class="text-black lg:text-white  text-[16px] lg:text-[18px] font-medium leading-[24px] group-hover:text-[#FF8C00] transition-all duration-300 ease-in">
+                                contact
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="toogle-button">
+                    <label class="inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="toggle" class="sr-only">
+
+                        <div id="track" class="w-14 h-7 bg-gray-300 rounded-full transition duration-300 relative">
+
+                            <div id="dot"
+                                class="absolute left-1 top-1 w-5 h-5 bg-white rounded-full transition-all duration-300">
+                            </div>
+
+                        </div>
+                    </label>
+                </div>
+                <button class="lg:hidden text-white" id="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars text-[30px]"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[66px] w-full">
+
+
+
+        <!-- SECTION 1 -->
+        <section class="h-screen sticky top-[66px] flex items-center  h-[calc(100vh-80px)] w-full bg-black">
+            <div class="container mx-auto px-4 relative">
+                <h1
+                    class="banner-header relative text-[30px] lg:text-[100px] lg:leading-[120px] xl:text-[200px] font-bold text-white xl:leading-[242px] text-start lg:text-center tracking-[2px] -z-1">
+                    BUDDHADEV
+                </h1>
+                <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 lg:ml-[200px]">
+                    Creative Web Developer
+
+                </p>
+                <div class="flex items-center lg:justify-center  lg:-mt-50">
+                    <img src="./image/banner-person.png" alt="banner image not found"
+                        class="max-w-[400px] h-auto object-cover">
+                </div>
+
+
+                <div class="absolute left-0 bottom-3 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 2 -->
+        <section class="h-screen sticky top-[66px] flex items-center h-[calc(100vh-80px)] w-[100%] bg-black py-10">
+            <div class="container mx-auto px-4 relative h-full">
+                <div class="grid  grid-cols-1 lg:grid-cols-2 gap-16 h-full">
+
+                    <div class="grid grid-cols-2 gap-10 h-[90%]">
+
+                        <div class="self-start">
+                            <img src="./image/image for website.jpg" alt="image not  found"
+                                class="w-[300px] h-auto lg:h-[600px] object-cover rounded-[200px]">
+                        </div>
+
+                        <div class="self-end">
+                            <img src="./image/image for website 2.webp" alt="image not  found"
+                                class="w-[300px] h-auto lg:h-[600px] object-cover rounded-[200px]">
+                        </div>
+
+                    </div>
+
+                    <div class="self-center">
+                        <h2
+                            class=" relative text-[30px] lg:text-[80px] lg:leading-[120px] font-bold text-white   tracking-[2px] -z-1">
+                            INTRODUCTION
+                        </h2>
+                        <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10 ">
+                            Hi, I’m Buddhadev sahoo, a creative web developerer and
+                            Graphic Designer
+                            and who designs clean, responsive, and user-friendly
+                            websites. I focus on modern layouts and smooth user
+                            experience
+                        </p>
+                        <div class="mt-5">
+                            <a href="#"
+                                class=" bg-[#FF8C00] text-white px-6 py-3 rounded-full flex items-center gap-5 mt-6 w-max">
+                                <span class=" text-[16px] lg:text-[20px]">Learn More</span>
+                                <span class="w-10 h-10 rounded-full flex items-center justify-center bg-black">
+                                    <i class="fa-solid fa-arrow-right text-[#FF8C00]"></i>
+                                </span>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="absolute left-0 bottom-10 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 3 -->
+        <section class="h-screen sticky top-[66px] flex items-center  h-[calc(100vh-80px)] w-full bg-black py-10">
+            <div class="container mx-auto px-4 relative h-full">
+                <div class="grid  grid-cols-1 lg:grid-cols-2 gap-16 ">
+
+                    <div class="lg:self-center">
+                        <h2
+                            class=" relative text-[30px] lg:text-[80px] lg:leading-[120px] font-bold text-white   tracking-[2px] -z-1">
+                            ABOUT ME
+                        </h2>
+                        <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10 ">
+                            I am a creative graphic designer with a
+                            passion for visual storytelling. I specialize in
+                            designing social media posts, posters, flyers,
+                            and basic branding. I focus on clean layouts,
+                            strong typography
+
+                        </p>
+                        <div class="mt-5">
+                            <a href="#"
+                                class=" bg-[#FF8C00] text-white px-6 py-3 rounded-full flex items-center gap-5 mt-6 w-max">
+                                <span class=" text-[16px] lg:text-[20px]">Learn More</span>
+                                <span class="w-10 h-10 rounded-full flex items-center justify-center bg-black">
+                                    <i class="fa-solid fa-arrow-right text-[#FF8C00]"></i>
+                                </span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="./image/about-image.jpg" alt=""
+                            class="w-full h-auto lg:h-full object-cover rounded-[20px]">
+                    </div>
+
+
+
+                </div>
+
+
+                <div class="absolute left-0 bottom-10 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section class="h-screen sticky top-[66px] flex items-center h-[calc(100vh-80px)] w-full bg-black py-10 ">
+            <div class="container mx-auto px-4 relative h-full">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 h-full">
+
+                    <div class=" relative z-20">
+
+                        <h2
+                            class="relative text-[30px] lg:text-[70px] lg:leading-[120px] font-bold text-white tracking-[2px] z-10">
+                            EDUCATION
+                        </h2>
+
+                        <div class="grid grid-cols-2 gap-10 mt-10 mt-[20px]">
+
+                            <div>
+                                <h3 class="text-[30px] font-medium text-white leading-9 mb-[10px]">
+                                    2024
+                                </h3>
+
+                                <h4 class="text-[30px] font-medium text-[#FF8C00] leading-9 mb-[10px]">
+                                    KLVM(ENG) SCHOOL
+                                </h4>
+
+                                <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10">
+                                    <span class="underline"> Chandernagore Kanailal
+                                        Vidyamandir </span>
+                                    (KLVM) is a historic,
+                                    renowned Bengali-medium
+                                    school in Hooghly, West Bengal,
+
+                                </p>
+                            </div>
+
+                            <div>
+                                <h3 class="text-[30px] font-medium text-white leading-9 mb-[10px]">
+                                    2025
+                                </h3>
+                                <h4 class="text-[30px] font-medium text-[#FF8C00] leading-9 mb-[10px]">
+                                    MAKAUT UNIVERCITY
+                                </h4>
+
+                                <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10">
+                                    <span class="underline">Bengal School of Technology and
+                                        Management (BSTM) </span>in Hooghly,
+                                    West Bengal, established in 2007-
+                                    2008 and affiliated with MAKAUT
+                                    (formerly WBUT)
+
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class=" relative z-10">
+
+                        <div>
+                            <img src="./image/education-image.png" alt="education image not found"
+                                class="rounded-tl-[200px] rounded-br-[200px] w-full h-auto lg:h-full object-cover">
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="absolute left-0 bottom-10 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 5 -->
+        <section class="h-screen sticky top-[66px] flex items-center h-[calc(100vh-80px)] w-full bg-black py-10 ">
+            <div class="container mx-auto px-4 relative h-full">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 h-full">
+
+                    <div class="self-center relative z-20">
+
+                        <h2
+                            class="relative text-[30px] lg:text-[70px] lg:leading-[120px] font-bold text-white tracking-[2px] z-10">
+                            WORK EXPERIENCE
+                        </h2>
+
+                        <div class="grid grid-cols-2 gap-10 mt-10">
+
+                            <div>
+                                <h3 class="text-[30px] font-medium text-white leading-9 mb-[10px]">
+                                    2023
+                                </h3>
+
+                                <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10">
+                                    Designed creative social
+                                    media posts, posters,
+                                    and basic branding
+                                    designs as practice
+                                    projects. Gained handson experience using
+                                    Canva and Photoshop
+                                    while improving visual
+                                    design skills.
+                                </p>
+                            </div>
+
+                            <div>
+                                <h3 class="text-[30px] font-medium text-white leading-9 mb-[10px]">
+                                    2026
+                                </h3>
+
+                                <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10">
+                                    Freelance Graphic
+                                    Designer (Beginner)
+                                    Designed creatives for
+                                    friends, local businesses,
+                                    and personal projects.
+                                    Focused on delivering
+                                    clean and attractive
+                                    designs based on client
+                                    requirements.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="self-center relative z-10">
+
+                        <div class="w-[350px] h-auto lg:h-[500px] rounded-[80px] relative  z-10">
+                            <img src="./image/image for website.jpg"
+                                class="w-[350px] h-auto lg:h-[500px] object-cover rounded-[80px]">
+
+                            <div
+                                class="absolute w-[350px] h-auto lg:h-[500px] rounded-[80px] left-[90%] bottom-[30%] z-20 hidden lg:block">
+                                <img src="./image/image for website 2.webp"
+                                    class="w-[350px] h-auto lg:h-[500px] object-cover rounded-[80px]">
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="absolute left-0 bottom-10 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- SECTION 6 -->
+        <section class="h-screen sticky top-[66px] flex items-center  h-[calc(100vh-80px)] w-full bg-black py-10">
+            <div class="container mx-auto px-4 relative h-full">
+                <div class="grid  grid-cols-1 lg:grid-cols-2 gap-16 ">
+
+                    <div class="">
+
+                        <div class="mb-20">
+
+                            <h2
+                                class=" relative text-[30px] lg:text-[80px] lg:leading-[120px] font-bold text-white   tracking-[2px] -z-1">
+                                ABOUT ME
+                            </h2>
+                            <p class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 mb-10 ">
+                                I am a creative graphic designer with a
+                                passion for visual storytelling. I specialize in
+                                designing social media posts, posters, flyers,
+                                and basic branding. I focus on clean layouts,
+                                strong typography
+
+                            </p>
+                            <div class="mt-5">
+                                <a href="#"
+                                    class=" bg-[#FF8C00] text-white px-6 py-3 rounded-full flex items-center gap-5 mt-6 w-max">
+                                    <span class=" text-[16px] lg:text-[20px]">Learn More</span>
+                                    <span class="w-10 h-10 rounded-full flex items-center justify-center bg-black">
+                                        <i class="fa-solid fa-arrow-right text-[#FF8C00]"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-information flex  flex-col gap-8">
+                            <div class="flex gap-8">
+                                <div
+                                    class="w-10 h-10 flex items-center justify-center bg-[#FF8C00] rounded-[5px] text-black text-[24px]">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </div>
+
+                                <div class="flex flex-col gap-3">
+                                    <h3 class="text-white text-[16px] lg:text-[20px] font-bold">Email</h3>
+
+                                    <a href="mailto:example@gmail.com"
+                                        class="text-white text-[16px] lg:text-[20px] font-medium inline-block">
+                                        example@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-8">
+                                <div
+                                    class="w-10 h-10 flex items-center justify-center bg-[#FF8C00] rounded-[5px] text-black text-[24px]">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+
+                                <div class="flex flex-col gap-3">
+                                    <h3 class="text-white text-[16px] lg:text-[20px] font-bold">Phone Number
+                                    </h3>
+
+                                    <a href="tel:+1234567890"
+                                        class="text-white text-[16px] lg:text-[20px] font-medium inline-block">
+                                        +91 7872135548
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-8">
+                                <div
+                                    class="w-10 h-10 flex items-center justify-center bg-[#FF8C00] rounded-[5px] text-black text-[24px]">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </div>
+
+                                <div class="flex flex-col gap-3">
+                                    <h3 class="text-white text-[16px] lg:text-[20px] font-bold">Social Media
+                                    </h3>
+
+                                    <a href="#" class="text-white text-[16px] lg:text-[20px] font-medium inline-block">
+                                        @buddhadev_sahoo
+                                    </a>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="./image/about-image.jpg" alt=""
+                            class="w-full h-auto lg:h-full object-cover rounded-[20px]">
+                    </div>
+
+
+
+                </div>
+
+                <div class="absolute left-0 bottom-10 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- SECTION 7 -->
+        <section class="h-screen sticky top-[66px] flex items-center  h-[calc(100vh-80px)] w-full bg-black">
+            <div class="container mx-auto px-4 relative">
+                <h1
+                    class="banner-header-2 relative text-[30px] lg:text-[100px] lg:leading-[120px] xl:text-[200px] font-bold text-white xl:leading-[242px] text-start lg:text-center tracking-[2px] -z-1">
+                    THANK YOU
+                </h1>
+                <p
+                    class="text-white text-[16px] lg:text-[28px] font-medium leading-[34px] mt-4 lg:ml-[200px] lg:mt-[100px]">
+                    Thank you for viewing my portfolio. I appreciate your time and interest.
+
+                </p>
+                <div class="flex items-center lg:justify-end  lg:-mt-70">
+                    <img src="./image/banner-person.png" alt="banner image not found"
+                        class="max-w-[400px] h-auto object-cover">
+                </div>
+
+
+                <div class="absolute left-0 bottom-3 flex items-center gap-5">
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full bg-[#FF8C00]">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+
+
+            </div>
+        </section>
+
+
+
+
+    </main>
+
+    <footer></footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+        integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
